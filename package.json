@@ -1,0 +1,19 @@
+{
+  "name": "myinv",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace web",
+    "dev:all": "concurrently -n web,api -c blue,green \"npm run dev --workspace web\" \"npm run dev --workspace api\"",
+    "dev:api": "npm run dev --workspace api",
+    "start:api": "npm run start --workspace api",
+    "build": "npm run build --workspace web",
+    "lint": "npm run lint --workspace web",
+    "typecheck": "npm run typecheck --workspace web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

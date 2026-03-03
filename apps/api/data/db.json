@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": "usr_31afdc3f81774b95",
+      "email": "cyberpolin@gmail.com",
+      "name": "Carlos González",
+      "paidUntil": null,
+      "cloudinaryFolder": "cyberpolin-gmail.com",
+      "latestSync": null,
+      "createdAt": "2026-03-03T23:10:00.615Z",
+      "updatedAt": "2026-03-03T23:10:00.615Z"
+    }
+  ],
+  "sessions": [],
+  "oauthStates": [],
+  "pendingPayments": [],
+  "logs": [
+    {
+      "id": "log_680d521b95039c84",
+      "createdAt": "2026-03-03T23:10:49.406Z",
+      "userId": "usr_31afdc3f81774b95",
+      "type": "auth.logout",
+      "message": "Session closed",
+      "meta": {}
+    },
+    {
+      "id": "log_714aa970bd66578e",
+      "createdAt": "2026-03-03T23:10:00.616Z",
+      "userId": "usr_31afdc3f81774b95",
+      "type": "auth.login",
+      "message": "Google OAuth login completed",
+      "meta": {
+        "email": "cyberpolin@gmail.com"
+      }
+    }
+  ]
+}
